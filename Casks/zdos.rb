@@ -7,13 +7,10 @@
 # is private. After each release, bump version and both sha256 values
 # (dist/SHA256SUMS.txt from `npm run dist`).
 cask "zdos" do
-  arch arm: "arm64", intel: "x64"
+  version "0.0.8"
+  sha256 "6b3bda4b3479e5223a99b3442a46e72a36e4fbbde58e31efbfd032e069557174"
 
-  version "0.0.7"
-  sha256 arm:   "dd5af4eec48266c89f07bdcc2836c0f341b692d9ec7c33943ea5b3f27e86ab24",
-         intel: "841bb5aa25c5a801630b7f7b7b9daff48216dd80d8ab6c90965ea13baf51c8f6"
-
-  url "https://github.com/pt-23/zdos-releases/releases/download/v#{version}/zDOS-mac-#{arch}.zip"
+  url "https://github.com/pt-23/zdos-releases/releases/download/v#{version}/zDOS-mac-arm64.zip"
   name "zDOS"
   desc "Zero Dollar Operating System: a company's work as a map of AI agent sessions"
   homepage "https://github.com/pt-23/zdos-releases"
@@ -26,6 +23,7 @@ cask "zdos" do
   # Agent sessions run in tmux, and their status hooks run as `node <hook>.cjs`.
   depends_on formula: "tmux"
   depends_on formula: "node"
+  depends_on arch: :arm64
   depends_on :macos
 
   app "zDOS.app"
