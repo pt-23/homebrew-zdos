@@ -9,9 +9,9 @@
 cask "zdos" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.2"
-  sha256 arm:   "318b341d4f6a9c53c737449efb34afea2b90070b80f6f519ab4809ad8243666f",
-         intel: "41a3be36dab4bb958249a9efe88c06b213586a20f5827cb3a41055ebdc9b80e9"
+  version "0.0.3"
+  sha256 arm:   "1f3ddbeb1e48711c0649f07f243b7729d4262b457b4de58e8d6d0137a1635233",
+         intel: "e61445e27bd0b6945ef149f3e2b10e223b8eec9a88e4830b909cf7ae143d2407"
 
   url "https://github.com/pt-23/zdos-releases/releases/download/v#{version}/zDOS-mac-#{arch}.zip"
   name "zDOS"
