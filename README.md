@@ -4,6 +4,8 @@ Homebrew tap for zDOS, the Zero Dollar Operating System: a company's work as a
 map, where every node can be a resumable AI agent session.
 
 ```bash
+brew tap pt-23/zdos
+brew trust pt-23/zdos   # Homebrew loads a tap's casks only once you trust it
 brew install --cask pt-23/zdos/zdos
 ```
 

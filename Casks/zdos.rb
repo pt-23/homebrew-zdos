@@ -1,5 +1,6 @@
 # Homebrew cask for zDOS, in the tap repo github.com/pt-23/homebrew-zdos:
 #
+#   brew tap pt-23/zdos && brew trust pt-23/zdos
 #   brew install --cask pt-23/zdos/zdos
 #
 # The zips come from pt-23/zdos-releases (public) because the source repo
