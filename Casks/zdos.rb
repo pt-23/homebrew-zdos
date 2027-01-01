@@ -7,8 +7,8 @@
 # is private. After each release, bump version and both sha256 values
 # (dist/SHA256SUMS.txt from `npm run dist`).
 cask "zdos" do
-  version "0.0.10"
-  sha256 "6a580791f5b14700c350bb6eb52b3002f037c3c5efccabe6f296f61ca9031a91"
+  version "0.0.11"
+  sha256 "affc4b494ed03575f6e5972a990f12b9e48d3a538ce5491b4d1eb3a4ec42ad53"
 
   url "https://github.com/pt-23/zdos-releases/releases/download/v#{version}/zDOS-mac-arm64.zip"
   name "zDOS"
